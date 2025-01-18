@@ -2,7 +2,7 @@ Welcome to the progetto wiki!
 
 **endpoints:**
 
- _ POST - https://q75hjgepsi.execute-api.us-east-1.amazonaws.com/dev/users/createUser_
+  _POST - https://q75hjgepsi.execute-api.us-east-1.amazonaws.com/dev/users/createUser_
 
 		headers:
 		 Content-Type : application/json
