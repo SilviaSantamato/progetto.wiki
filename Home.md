@@ -8,10 +8,10 @@ Welcome to the progetto wiki!
 		                 Content-Type : application/json
 		request:
 				 {
-				   "userId": "1", _(string)_
-				   "name": "Silvia", _(string)_
-				   "data" : { _(you can put in here whatever json map you like, _
-                                              _accepting nested, null and empty fields_ } _(THIS FIELD IS OPTIONAL)_
+				   "userId": "1", #_string_
+				   "name": "Silvia", #_string_
+				   "data" : { #_you can put in here whatever json map you like, _
+                                              _accepting nested, null and empty fields_ } #_THIS FIELD IS OPTIONAL_
 				 }
 
 
