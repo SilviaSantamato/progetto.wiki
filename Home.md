@@ -5,7 +5,7 @@ Welcome to the progetto wiki!
   _POST - https://q75hjgepsi.execute-api.us-east-1.amazonaws.com/dev/users/createUser_
 
 		headers:
-		 Content-Type : application/json
+		                 Content-Type : application/json
 		request:
 				 {
 				   "userId": "1",
